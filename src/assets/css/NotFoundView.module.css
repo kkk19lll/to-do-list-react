@@ -1,0 +1,192 @@
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.row {
+    min-height: 80vh;
+}
+
+.card {
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.title {
+    text-align: center;
+    color: #ff4d4f;
+    margin-bottom: 0 !important;
+    font-size: 72px !important;
+    font-weight: 800;
+    background: linear-gradient(135deg, #ff4d4f, #ff7875);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 24px !important;
+    font-weight: 600;
+    color: #262626;
+    margin-bottom: 8px !important;
+}
+
+.description {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+    display: block;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.emoji {
+    font-size: 80px;
+    animation: bounce 2s infinite;
+}
+
+.extra {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.helpCard :global(.ant-card-head-title),
+.contactCard :global(.ant-card-head-title) {
+    font-size: 14px;
+    font-weight: 600;
+    color: #595959;
+}
+
+.helpCard :global(.ant-card-body),
+.contactCard :global(.ant-card-body) {
+    padding: 16px;
+}
+
+.helpCard,
+.contactCard {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.helpCard:hover,
+.contactCard:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .title {
+        font-size: 48px !important;
+    }
+
+    .subtitle {
+        font-size: 20px !important;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .emoji {
+        font-size: 60px;
+    }
+
+    .card :global(.ant-card-body) {
+        padding: 24px 16px !important;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 36px !important;
+    }
+
+    .subtitle {
+        font-size: 18px !important;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .emoji {
+        font-size: 50px;
+    }
+
+    .extra {
+        margin-top: 24px;
+    }
+}
+
+/* Стили для кнопок */
+.card :global(.ant-btn) {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.card :global(.ant-btn-primary) {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.card :global(.ant-btn-primary:hover) {
+    background: linear-gradient(135deg, #5a6fd8, #6a4190);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+    transform: translateY(-1px);
+}
+
+.card :global(.ant-btn:not(.ant-btn-primary)) {
+    border: 1px solid #d9d9d9;
+    color: #595959;
+}
+
+.card :global(.ant-btn:not(.ant-btn-primary):hover) {
+    border-color: #667eea;
+    color: #667eea;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,374 @@
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8e8e8;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin: 0 0 12px 0;
+  font-weight: 700;
+  color: #1890ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.headerIcon {
+  font-size: 28px;
+  color: #1890ff;
+}
+
+.subtitle {
+  margin: 0;
+  color: #595959;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.inputSection {
+  margin-bottom: 24px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8e8e8;
+}
+
+.inputContainer {
+  display: flex;
+  gap: 12px;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 8px;
+  border: 1px solid #d9d9d9;
+  transition: all 0.3s;
+}
+
+.inputContainer:focus-within {
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.1);
+}
+
+.input {
+  flex: 1;
+  border: none;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 6px;
+  outline: none;
+  background: transparent;
+  color: #262626;
+}
+
+.input::placeholder {
+  color: #8c8c8c;
+}
+
+.addButton {
+  background: #1890ff;
+  border: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  flex-shrink: 0;
+}
+
+.addButton:hover {
+  background: #40a9ff;
+  transform: scale(1.05);
+}
+
+.plusIcon {
+  color: white;
+  font-size: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8e8e8;
+}
+
+.filterBtn {
+  padding: 12px 20px;
+  border: 1px solid #d9d9d9;
+  background: white;
+  color: #595959;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filterBtn:hover {
+  border-color: #1890ff;
+  color: #1890ff;
+  transform: translateY(-1px);
+}
+
+.filterBtn.active {
+  background: #1890ff;
+  color: white;
+  border-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.2);
+}
+
+.filterIcon {
+  font-size: 14px;
+}
+
+.list {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: #8c8c8c;
+}
+
+.emptyIcon {
+  font-size: 56px;
+  margin-bottom: 20px;
+  color: #d9d9d9;
+  opacity: 0.7;
+}
+
+.emptyState p {
+  margin: 0;
+  font-size: 16px;
+  color: #8c8c8c;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s;
+  animation: slideIn 0.2s ease-out;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:hover {
+  background-color: #fafafa;
+}
+
+.item.completed {
+  background-color: #f8f9fa;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkboxContainer input {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d9d9d9;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+  background: white;
+  flex-shrink: 0;
+}
+
+.checkboxContainer input:checked + .checkmark {
+  background: #1890ff;
+  border-color: #1890ff;
+  box-shadow: 0 2px 4px rgba(24, 144, 255, 0.2);
+}
+
+.checkIcon {
+  color: white;
+  font-size: 12px;
+}
+
+.text {
+  flex: 1;
+  font-size: 16px;
+  color: #262626;
+  line-height: 1.5;
+  transition: all 0.3s;
+}
+
+.item.completed .text {
+  text-decoration: line-through;
+  color: #8c8c8c;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: all 0.3s;
+  opacity: 0.7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.deleteButton:hover {
+  opacity: 1;
+  background-color: #fff2f0;
+  transform: scale(1.1);
+}
+
+.deleteIcon {
+  color: #ff4d4f;
+  font-size: 14px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.count {
+  color: #595959;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.clearButton {
+  background: #ff4d4f;
+  border: 1px solid #ff4d4f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.clearButton:hover {
+  background: #ff7875;
+  border-color: #ff7875;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(255, 77, 79, 0.2);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 16px;
+  }
+  
+  .header {
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+  
+  .header h1 {
+    font-size: 28px;
+    gap: 12px;
+  }
+  
+  .headerIcon {
+    font-size: 24px;
+  }
+  
+  .inputSection {
+    padding: 16px;
+  }
+  
+  .filters {
+    padding: 16px;
+    gap: 8px;
+  }
+  
+  .filterBtn {
+    padding: 10px 16px;
+    flex: 1;
+    min-width: 120px;
+    justify-content: center;
+  }
+  
+  .footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 16px;
+  }
+  
+  .item {
+    padding: 14px 16px;
+  }
+}
